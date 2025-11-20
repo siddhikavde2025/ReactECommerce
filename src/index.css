@@ -1,0 +1,23 @@
+.card1{
+width:300px !important;
+float: left;
+margin:10px;
+cursor: pointer;
+box-shadow: 5px 5px gray;
+}
+.img1{
+height: 300px;
+}
+.btn1{
+  margin-left: 150px;
+}
+.btn1 button{
+  margin: 30px;
+  padding: 7px;
+  width: 120px;
+}
+.n{
+  margin: 10px;
+  text-decoration: none;
+  color: rgb(244, 244, 247);
+}
